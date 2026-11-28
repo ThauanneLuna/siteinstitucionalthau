@@ -207,7 +207,7 @@ Criar produtos e experiências que unam **personalidade, criatividade e signific
 
 <div align="center">
 
-<a href="https://thaulunastudio.lovable.app">
+<a href="https://thauanneluna.github.io/ThauLunaStudio/">
 
 <img src="https://img.shields.io/badge/🌙%20Thau%20Luna%20Studio-F8BBD0?style=for-the-badge">
 
@@ -215,7 +215,7 @@ Criar produtos e experiências que unam **personalidade, criatividade e signific
 
 <br><br>
 
-**thaulunastudio.lovable.app**
+**thauanneluna.github.io/ThauLunaStudio**
 
 </div>
 

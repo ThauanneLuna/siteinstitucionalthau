@@ -59,21 +59,7 @@ if (themeToggle) {
 const backToTop = document.getElementById('backToTop');
 if (backToTop) backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-// Menu: destaca a seção atual e mostra o botão de topo
-const navLinks = [...document.querySelectorAll('.nav-links a')];
-function onScroll() {
-  if (backToTop) backToTop.classList.toggle('visible', window.scrollY > 400);
-  let current = navLinks[0];
-  navLinks.forEach(a => {
-    const target = document.querySelector(a.getAttribute('href'));
-    if (target && target.getBoundingClientRect().top <= 140) current = a;
-  });
-  navLinks.forEach(a => a.classList.toggle('active', a === current));
-  // no celular, mantém o link ativo visível dentro do menu rolável
-  const box = current && current.parentElement;
-  if (box && box.scrollWidth > box.clientWidth) {
-    box.scrollLeft = current.offsetLeft - (box.clientWidth - current.offsetWidth) / 2;
-  }
-}
+// Botão de topo
+function onScroll() { if (backToTop) backToTop.classList.toggle('visible', window.scrollY > 400); }
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
