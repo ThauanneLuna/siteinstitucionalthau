@@ -213,3 +213,15 @@ section.alt{background:var(--bg-alt)}
 .main-nav a[aria-current="page"]{background:var(--btn);color:var(--btn-text)}
 @media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.foot-grid{grid-template-columns:1fr}.hero-actions a{width:100%;justify-content:center}.legal-sec{padding:1.5rem 1.2rem}}
+
+/* ===== Sobre: fundadora e fecho ===== */
+.fundadora{max-width:44rem;margin:0 auto;text-align:center}
+.fundadora h2{font-family:var(--font-display);font-size:clamp(2rem,5vw,2.6rem);font-weight:600;line-height:1.15;margin:.4rem 0 1.4rem}
+.fundadora h2 em{font-style:italic;color:var(--accent)}
+.fundadora p{color:var(--sub);line-height:1.85;margin-bottom:1rem}
+.fund-sign{display:grid;gap:.15rem;margin-top:1.8rem!important;padding-top:1.4rem;border-top:1px solid var(--line)}
+.fund-sign strong{font-family:var(--font-display);font-size:1.8rem;font-weight:600;color:var(--text);line-height:1.1}
+.fund-sign span{font-size:.85rem;color:var(--sub)}
+.fecho{text-align:center}
+.fecho .section-title{margin-bottom:1.4rem}
+.fecho-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
